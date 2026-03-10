@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+img{
+width:150px;
+margin:10px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<img src="https://via.placeholder.com/150" onclick="enlarge(this)">
+<img src="https://via.placeholder.com/150" onclick="enlarge(this)">
+
+<br>
+
+<img id="big" width="400">
+
+<script>
+
+function enlarge(img){
+document.getElementById("big").src=img.src;
+}
+
+</script>
+
+</body>
+</html>

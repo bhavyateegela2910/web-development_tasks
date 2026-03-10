@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+nav{
+background:black;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.menu{
+display:flex;
+}
+
+@media(max-width:600px){
+
+.menu{
+display:none;
+flex-direction:column;
+}
+
+.menu.active{
+display:flex;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button onclick="toggleMenu()">☰</button>
+
+<nav class="menu" id="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("active");
+}
+
+</script>
+
+</body>
+</html>
